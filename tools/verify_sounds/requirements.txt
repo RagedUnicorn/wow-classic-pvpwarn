@@ -1,2 +1,2 @@
-lupa==2.8
+lupa==2.9
 pytest==9.2.0

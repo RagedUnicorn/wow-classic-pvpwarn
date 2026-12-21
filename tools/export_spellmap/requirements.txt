@@ -2,7 +2,7 @@
 
 # Lua parser for loading the SpellMap / SpellAvoidMap source.
 # The exporter reuses the loader + assembler from ../spellmap_core, which depend on lupa.
-lupa==2.8
+lupa==2.9
 
 # Testing framework
 pytest==9.2.0
